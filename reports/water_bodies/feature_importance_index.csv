@@ -1,0 +1,3 @@
+model,feature_index,importance
+random_forest,0,1.0
+gbt,0,1.0

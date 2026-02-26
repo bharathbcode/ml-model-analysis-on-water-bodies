@@ -1,0 +1,30 @@
+{
+  "project_name": "Water Bodies Analytics",
+  "data_source_folder": "../reports/water_bodies",
+  "dashboards": [
+    {
+      "name": "Dashboard 1 - Data Quality & Pipeline Monitoring",
+      "file": "dashboard1.twbx",
+      "focus": ["dataset_profile", "null_profile", "pipeline_lineage"]
+    },
+    {
+      "name": "Dashboard 2 - Distribution Overview",
+      "file": "dashboard2.twbx",
+      "focus": ["geometry_distribution", "summary_totals"]
+    },
+    {
+      "name": "Dashboard 3 - Data Completeness & Samples",
+      "file": "dashboard3.twbx",
+      "focus": ["null_profile", "sample_records"]
+    },
+    {
+      "name": "Dashboard 4 - Operational Monitoring",
+      "file": "dashboard4.twbx",
+      "focus": ["pipeline_status", "refresh_tracking"]
+    }
+  ],
+  "interactive_controls": {
+    "parameters": ["column_selector", "null_ratio_threshold"],
+    "lod_examples": ["{FIXED [column]: AVG([null_ratio])}"]
+  }
+}
